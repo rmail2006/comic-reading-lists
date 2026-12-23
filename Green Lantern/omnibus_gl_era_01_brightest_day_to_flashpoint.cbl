@@ -5,6 +5,7 @@
     <Book Series="Brightest Day" Volume="2010" Number="0" Year="2010" />
     <Book Series="Brightest Day" Volume="2010" Number="1" Year="2010" />
     <Book Series="Brightest Day" Volume="2010" Number="2" Year="2010" />
+    <Book Series="Green Lantern Corps" Volume="2006" Number="47" Year="2010" />
     <Book Series="Green Lantern" Volume="2005" Number="53" Year="2010" />
     <Book Series="Brightest Day" Volume="2010" Number="3" Year="2010" />
     <Book Series="Brightest Day" Volume="2010" Number="4" Year="2010" />
