@@ -21,6 +21,14 @@
     <Book Series="Green Lantern" Volume="2023" Number="11" Year="2024" />
     <Book Series="Green Lantern" Volume="2023" Number="12" Year="2024" />
 
+    <!-- Dawn of DC Alan Scott Miniseries -->
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="1" Year="2023" />
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="2" Year="2023" />
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="3" Year="2023" />
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="4" Year="2024" />
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="5" Year="2024" />
+    <Book Series="Alan Scott The Green Lantern" Volume="2023" Number="6" Year="2024" />
+
     <!-- Note #702: Reading Note - Green Lantern War Journal (2023): John Stewart prologue appears in Green Lantern #1-3 backups. -->
     <Book Series="Green Lantern Reading Notes" Volume="2026" Number="702" Year="2026" />
 
@@ -48,6 +56,7 @@
     <Book Series="Green Lantern" Volume="2023" Number="17" Year="2024" />
     <Book Series="Green Lantern" Volume="2023" Number="18" Year="2024" />
     <Book Series="Green Lantern Civil Corps Special" Volume="2025" Number="1" Year="2025" />
+    <Book Series="Green Lantern Green Arrow World's Finest Special" Volume="2025" Number="1" Year="2025" />
     <Book Series="Green Lantern Fractured Spectrum Special" Volume="2025" Number="1" Year="2025" />
     <Book Series="Green Lantern" Volume="2023" Number="19" Year="2025" />
     <Book Series="Green Lantern" Volume="2023" Number="20" Year="2025" />
@@ -78,12 +87,18 @@
     <Book Series="Green Lantern Corps" Volume="2025" Number="11" Year="2025" />
     <Book Series="Green Lantern" Volume="2023" Number="30" Year="2025" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="12" Year="2026" />
+
+    <!-- Note #705: Optional Read - DC K.O. (2025-2026) event & The Flash #28 for wider tournament context around Galactic Slam. -->
+    <Book Series="Green Lantern Reading Notes" Volume="2026" Number="705" Year="2026" />
+    <Book Series="DC K.O. Green Lantern Galactic Slam" Volume="2026" Number="1" Year="2026" />
+    
     <Book Series="Green Lantern" Volume="2023" Number="31" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="13" Year="2026" />
     <Book Series="Green Lantern" Volume="2023" Number="32" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="14" Year="2026" />
     <Book Series="Green Lantern" Volume="2023" Number="33" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="15" Year="2026" />
+    <Book Series="Tales of the Green Lantern Corps Guy Gardner" Volume="2026" Number="1" Year="2026" />
     <Book Series="Green Lantern" Volume="2023" Number="34" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="16" Year="2026" />
     <Book Series="Green Lantern" Volume="2023" Number="35" Year="2026" />
@@ -91,13 +106,19 @@
     <Book Series="Green Lantern" Volume="2023" Number="36" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="18" Year="2026" />
     <Book Series="Green Lantern" Volume="2023" Number="37" Year="2026" />
-    <Book Series="Green Lantern" Volume="2023" Number="38" Year="2026" />
-
-    <!-- DC K.O. Lantern tie-in / current-era side issue -->
-    <Book Series="DC K.O. Green Lantern Galactic Slam" Volume="2026" Number="1" Year="2026" />
-
-    <!-- Green Lantern Corps continuation -->
     <Book Series="Green Lantern Corps" Volume="2025" Number="19" Year="2026" />
+    <Book Series="Green Lantern" Volume="2023" Number="38" Year="2026" />
     <Book Series="Green Lantern Corps" Volume="2025" Number="20" Year="2026" />
+
+    <!-- Note #706: Reading Note - Green Lantern: First Light: Green Lantern #40-42 interleaves with Green Lantern Corps #22-23. -->
+    <Book Series="Green Lantern Reading Notes" Volume="2026" Number="706" Year="2026" />
+
+    <Book Series="Green Lantern" Volume="2023" Number="39" Year="2026" />
+    <Book Series="Green Lantern Corps" Volume="2025" Number="21" Year="2026" />
+    <Book Series="Green Lantern" Volume="2023" Number="40" Year="2026" />
+    <Book Series="Green Lantern Corps" Volume="2025" Number="22" Year="2026" />
+    <Book Series="Green Lantern" Volume="2023" Number="41" Year="2026" />
+    <Book Series="Green Lantern Corps" Volume="2025" Number="23" Year="2026" />
+    <Book Series="Green Lantern" Volume="2023" Number="42" Year="2026" />
   </Books>
 </ReadingList>
