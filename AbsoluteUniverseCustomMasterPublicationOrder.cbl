@@ -191,6 +191,28 @@
     <Book Series="Absolute Green Arrow" Number="4" Volume="2026" />
     <Book Series="Absolute Catwoman" Number="3" Volume="2026" />
 
-    <!-- Not added yet: Absolute Cassandra Cain: The Shadow's Hand #1; you said this has moved to 16 Sept 2026. -->
+    <!-- ==================== LATE 2026 UPDATE (SEPT – DEC 2026) ==================== -->
+    <Book Series="Absolute Cassandra Cain: The Shadow's Hand" Number="1" Volume="2026" />
+    <Book Series="Absolute Green Arrow" Number="5" Volume="2026" />
+    <Book Series="Batman Day 2026: Batman of Two Worlds" Number="1" Volume="2026" />
+    <Book Series="Absolute Batman" Number="24" Volume="2024" />
+    <Book Series="Absolute Wonder Woman" Number="24" Volume="2024" />
+    <Book Series="Absolute Flash" Number="19" Volume="2025" />
+    <Book Series="Absolute Superman" Number="24" Volume="2024" />
+    <Book Series="Absolute Green Lantern" Number="19" Volume="2025" />
+    <Book Series="Absolute Flash" Number="20" Volume="2025" />
+    <Book Series="Absolute Green Arrow" Number="6" Volume="2026" />
+    <Book Series="DC All-In Saga: Darkseid vs the World" Number="1" Volume="2026" />
+    <Book Series="Absolute Batman" Number="25" Volume="2024" />
+    <Book Series="Absolute Wonder Woman" Number="25" Volume="2024" />
+    <Book Series="Absolute Superman" Number="25" Volume="2024" />
+    <Book Series="Absolute Green Lantern" Number="20" Volume="2025" />
+    <Book Series="Absolute Catwoman" Number="4" Volume="2026" />
+    <Book Series="Absolute Flash" Number="21" Volume="2025" />
+    <Book Series="Absolute Wonder Woman" Number="26" Volume="2024" />
+    <Book Series="Absolute Superman" Number="26" Volume="2024" />
+    <Book Series="Absolute Batman: Beyond Ark M" Number="1" Volume="2026" />
+    <Book Series="Absolute Flash" Number="22" Volume="2025" />
+    <Book Series="Absolute Wonder Woman" Number="27" Volume="2024" />
   </Books>
 </ReadingList>
